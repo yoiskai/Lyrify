@@ -1,0 +1,1990 @@
+{
+ "clean": [
+  [
+   "Hello (yeah) world",
+   false,
+   false,
+   "Hello (yeah) world"
+  ],
+  [
+   "Hello (yeah) world",
+   false,
+   true,
+   "Hello (yeah) world"
+  ],
+  [
+   "Hello (yeah) world",
+   true,
+   false,
+   "Hello world"
+  ],
+  [
+   "Hello (yeah) world",
+   true,
+   true,
+   "Hello world"
+  ],
+  [
+   "I'm (oh (yeah)) here",
+   false,
+   false,
+   "I'm (oh (yeah)) here"
+  ],
+  [
+   "I'm (oh (yeah)) here",
+   false,
+   true,
+   "I'm (oh (yeah)) here"
+  ],
+  [
+   "I'm (oh (yeah)) here",
+   true,
+   false,
+   "I'm here"
+  ],
+  [
+   "I'm (oh (yeah)) here",
+   true,
+   true,
+   "I'm here"
+  ],
+  [
+   "[Chorus] Sing it",
+   false,
+   false,
+   "[Chorus] Sing it"
+  ],
+  [
+   "[Chorus] Sing it",
+   false,
+   true,
+   "[Chorus] Sing it"
+  ],
+  [
+   "[Chorus] Sing it",
+   true,
+   false,
+   "Sing it"
+  ],
+  [
+   "[Chorus] Sing it",
+   true,
+   true,
+   "Sing it"
+  ],
+  [
+   "Go {go} go <ha> now",
+   false,
+   false,
+   "Go {go} go <ha> now"
+  ],
+  [
+   "Go {go} go <ha> now",
+   false,
+   true,
+   "Go {go} go <ha> now"
+  ],
+  [
+   "Go {go} go <ha> now",
+   true,
+   false,
+   "Go go now"
+  ],
+  [
+   "Go {go} go <ha> now",
+   true,
+   true,
+   "Go go now"
+  ],
+  [
+   "*whispers* hey",
+   false,
+   false,
+   "*whispers* hey"
+  ],
+  [
+   "*whispers* hey",
+   false,
+   true,
+   "*whispers* hey"
+  ],
+  [
+   "*whispers* hey",
+   true,
+   false,
+   "hey"
+  ],
+  [
+   "*whispers* hey",
+   true,
+   true,
+   "hey"
+  ],
+  [
+   "f*ck that *yeah*",
+   false,
+   false,
+   "f*ck that *yeah*"
+  ],
+  [
+   "f*ck that *yeah*",
+   false,
+   true,
+   "f*ck that *yeah*"
+  ],
+  [
+   "f*ck that *yeah*",
+   true,
+   false,
+   "f*ck that"
+  ],
+  [
+   "f*ck that *yeah*",
+   true,
+   true,
+   "f*ck that"
+  ],
+  [
+   "Say \"hello\" now",
+   false,
+   false,
+   "Say \"hello\" now"
+  ],
+  [
+   "Say \"hello\" now",
+   false,
+   true,
+   "Say now"
+  ],
+  [
+   "Say \"hello\" now",
+   true,
+   false,
+   "Say \"hello\" now"
+  ],
+  [
+   "Say \"hello\" now",
+   true,
+   true,
+   "Say now"
+  ],
+  [
+   "„cytat” i tak",
+   false,
+   false,
+   "„cytat” i tak"
+  ],
+  [
+   "„cytat” i tak",
+   false,
+   true,
+   "i tak"
+  ],
+  [
+   "„cytat” i tak",
+   true,
+   false,
+   "„cytat” i tak"
+  ],
+  [
+   "„cytat” i tak",
+   true,
+   true,
+   "i tak"
+  ],
+  [
+   "“quoted” text",
+   false,
+   false,
+   "“quoted” text"
+  ],
+  [
+   "“quoted” text",
+   false,
+   true,
+   "text"
+  ],
+  [
+   "“quoted” text",
+   true,
+   false,
+   "“quoted” text"
+  ],
+  [
+   "“quoted” text",
+   true,
+   true,
+   "text"
+  ],
+  [
+   "«bonjour» toi",
+   false,
+   false,
+   "«bonjour» toi"
+  ],
+  [
+   "«bonjour» toi",
+   false,
+   true,
+   "toi"
+  ],
+  [
+   "«bonjour» toi",
+   true,
+   false,
+   "«bonjour» toi"
+  ],
+  [
+   "«bonjour» toi",
+   true,
+   true,
+   "toi"
+  ],
+  [
+   "‹a› b",
+   false,
+   false,
+   "‹a› b"
+  ],
+  [
+   "‹a› b",
+   false,
+   true,
+   "b"
+  ],
+  [
+   "‹a› b",
+   true,
+   false,
+   "‹a› b"
+  ],
+  [
+   "‹a› b",
+   true,
+   true,
+   "b"
+  ],
+  [
+   "open (bracket here",
+   false,
+   false,
+   "open (bracket here"
+  ],
+  [
+   "open (bracket here",
+   false,
+   true,
+   "open (bracket here"
+  ],
+  [
+   "open (bracket here",
+   true,
+   false,
+   "open"
+  ],
+  [
+   "open (bracket here",
+   true,
+   true,
+   "open"
+  ],
+  [
+   "rest of adlib) and more",
+   false,
+   false,
+   "rest of adlib) and more"
+  ],
+  [
+   "rest of adlib) and more",
+   false,
+   true,
+   "rest of adlib) and more"
+  ],
+  [
+   "rest of adlib) and more",
+   true,
+   false,
+   "and more"
+  ],
+  [
+   "rest of adlib) and more",
+   true,
+   true,
+   "and more"
+  ],
+  [
+   "  - leading dash",
+   false,
+   false,
+   "leading dash"
+  ],
+  [
+   "  - leading dash",
+   false,
+   true,
+   "leading dash"
+  ],
+  [
+   "  - leading dash",
+   true,
+   false,
+   "leading dash"
+  ],
+  [
+   "  - leading dash",
+   true,
+   true,
+   "leading dash"
+  ],
+  [
+   "Hi , there !",
+   false,
+   false,
+   "Hi, there!"
+  ],
+  [
+   "Hi , there !",
+   false,
+   true,
+   "Hi, there!"
+  ],
+  [
+   "Hi , there !",
+   true,
+   false,
+   "Hi, there!"
+  ],
+  [
+   "Hi , there !",
+   true,
+   true,
+   "Hi, there!"
+  ],
+  [
+   "(only adlib)",
+   false,
+   false,
+   "(only adlib)"
+  ],
+  [
+   "(only adlib)",
+   false,
+   true,
+   "(only adlib)"
+  ],
+  [
+   "(only adlib)",
+   true,
+   false,
+   ""
+  ],
+  [
+   "(only adlib)",
+   true,
+   true,
+   ""
+  ],
+  [
+   "don't stop",
+   false,
+   false,
+   "don't stop"
+  ],
+  [
+   "don't stop",
+   false,
+   true,
+   "don't stop"
+  ],
+  [
+   "don't stop",
+   true,
+   false,
+   "don't stop"
+  ],
+  [
+   "don't stop",
+   true,
+   true,
+   "don't stop"
+  ],
+  [
+   "Ünïcödé (ad-lib) słowa",
+   false,
+   false,
+   "Ünïcödé (ad-lib) słowa"
+  ],
+  [
+   "Ünïcödé (ad-lib) słowa",
+   false,
+   true,
+   "Ünïcödé (ad-lib) słowa"
+  ],
+  [
+   "Ünïcödé (ad-lib) słowa",
+   true,
+   false,
+   "Ünïcödé słowa"
+  ],
+  [
+   "Ünïcödé (ad-lib) słowa",
+   true,
+   true,
+   "Ünïcödé słowa"
+  ],
+  [
+   "a ( b ) c [ d ] e",
+   false,
+   false,
+   "a ( b ) c [ d ] e"
+  ],
+  [
+   "a ( b ) c [ d ] e",
+   false,
+   true,
+   "a ( b ) c [ d ] e"
+  ],
+  [
+   "a ( b ) c [ d ] e",
+   true,
+   false,
+   "a c e"
+  ],
+  [
+   "a ( b ) c [ d ] e",
+   true,
+   true,
+   "a c e"
+  ],
+  [
+   "”x” y",
+   false,
+   false,
+   "”x” y"
+  ],
+  [
+   "”x” y",
+   false,
+   true,
+   "y"
+  ],
+  [
+   "”x” y",
+   true,
+   false,
+   "”x” y"
+  ],
+  [
+   "”x” y",
+   true,
+   true,
+   "y"
+  ],
+  [
+   "no change at all",
+   false,
+   false,
+   "no change at all"
+  ],
+  [
+   "no change at all",
+   false,
+   true,
+   "no change at all"
+  ],
+  [
+   "no change at all",
+   true,
+   false,
+   "no change at all"
+  ],
+  [
+   "no change at all",
+   true,
+   true,
+   "no change at all"
+  ],
+  [
+   "<>empty",
+   false,
+   false,
+   "<>empty"
+  ],
+  [
+   "<>empty",
+   false,
+   true,
+   "<>empty"
+  ],
+  [
+   "<>empty",
+   true,
+   false,
+   "<>empty"
+  ],
+  [
+   "<>empty",
+   true,
+   true,
+   "<>empty"
+  ],
+  [
+   "x*y*z",
+   false,
+   false,
+   "x*y*z"
+  ],
+  [
+   "x*y*z",
+   false,
+   true,
+   "x*y*z"
+  ],
+  [
+   "x*y*z",
+   true,
+   false,
+   "x*y*z"
+  ],
+  [
+   "x*y*z",
+   true,
+   true,
+   "x*y*z"
+  ],
+  [
+   "(a) (b) (c)",
+   false,
+   false,
+   "(a) (b) (c)"
+  ],
+  [
+   "(a) (b) (c)",
+   false,
+   true,
+   "(a) (b) (c)"
+  ],
+  [
+   "(a) (b) (c)",
+   true,
+   false,
+   ""
+  ],
+  [
+   "(a) (b) (c)",
+   true,
+   true,
+   ""
+  ],
+  [
+   "\"\"",
+   false,
+   false,
+   "\"\""
+  ],
+  [
+   "\"\"",
+   false,
+   true,
+   ""
+  ],
+  [
+   "\"\"",
+   true,
+   false,
+   "\"\""
+  ],
+  [
+   "\"\"",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tab\there  spaced",
+   false,
+   false,
+   "tab here spaced"
+  ],
+  [
+   "tab\there  spaced",
+   false,
+   true,
+   "tab here spaced"
+  ],
+  [
+   "tab\there  spaced",
+   true,
+   false,
+   "tab here spaced"
+  ],
+  [
+   "tab\there  spaced",
+   true,
+   true,
+   "tab here spaced"
+  ],
+  [
+   "end with quote\"",
+   false,
+   false,
+   "end with quote\""
+  ],
+  [
+   "end with quote\"",
+   false,
+   true,
+   "end with quote"
+  ],
+  [
+   "end with quote\"",
+   true,
+   false,
+   "end with quote\""
+  ],
+  [
+   "end with quote\"",
+   true,
+   true,
+   "end with quote"
+  ]
+ ],
+ "norm": [
+  [
+   "Hello World (Remastered 2011)",
+   "hello world"
+  ],
+  [
+   "Song - 2011 Remaster",
+   "song"
+  ],
+  [
+   "Track [Live]",
+   "track"
+  ],
+  [
+   "Łódź – Radio Edit",
+   "łódź"
+  ],
+  [
+   "AC/DC: Back in Black",
+   "ac dc back in black"
+  ],
+  [
+   "Beyoncé",
+   "beyoncé"
+  ],
+  [
+   "Mr. Brightside",
+   "mr brightside"
+  ],
+  [
+   "Café del Mar - Version 2",
+   "café del mar"
+  ],
+  [
+   "A - B",
+   "a b"
+  ],
+  [
+   "  x  y  ",
+   "x y"
+  ]
+ ],
+ "first_artist": [
+  [
+   "A, B",
+   "A"
+  ],
+  [
+   "A & B",
+   "A"
+  ],
+  [
+   "A;B",
+   "A"
+  ],
+  [
+   "Solo",
+   "Solo"
+  ],
+  [
+   " Spaced , x",
+   "Spaced"
+  ]
+ ],
+ "lrc_text": "[ar:Someone]\n[00:01.00]First line\n[00:05.5]Second\r\n[00:10.123][00:30.00]Repeat\n[00:12:45]Colon frac\n[01:02]No frac\n[00:20.00]\n[00:25.00]  spaced  \nbad line\n[1234:00.00]x",
+ "lrc": [
+  [
+   1000,
+   "First line"
+  ],
+  [
+   5500,
+   "Second"
+  ],
+  [
+   10123,
+   "Repeat"
+  ],
+  [
+   12450,
+   "Colon frac"
+  ],
+  [
+   20000,
+   ""
+  ],
+  [
+   25000,
+   "spaced"
+  ],
+  [
+   30000,
+   "Repeat"
+  ],
+  [
+   62000,
+   "No frac"
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   "One"
+  ],
+  [
+   2000,
+   "Two"
+  ],
+  [
+   4000,
+   ""
+  ],
+  [
+   6000,
+   "Three"
+  ],
+  [
+   8000,
+   "Four"
+  ],
+  [
+   10000,
+   "Five (yeah)"
+  ],
+  [
+   12000,
+   "Six"
+  ],
+  [
+   14000,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   16000,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ]
+ ],
+ "compose": [
+  [
+   false,
+   "rolling",
+   1,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   0,
+   "One",
+   "Two"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   1500,
+   "One",
+   "Two"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   6100,
+   "Three",
+   "Four"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   9000,
+   "Four",
+   "Five (yeah)"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   10500,
+   "Five (yeah)",
+   "Six"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   12500,
+   "Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   1,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   0,
+   "One / Two",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   1500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   6100,
+   "Three / Four",
+   "Five (yeah)"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   9000,
+   "Four / Five (yeah)",
+   "Six"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   10500,
+   "Five (yeah) / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   12500,
+   "Six / xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   2,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   0,
+   "One / Two",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   1500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   6100,
+   "Three / Four / Five (yeah)",
+   "Six"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   9000,
+   "Four / Five (yeah) / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   10500,
+   "Five (yeah) / Six / xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   12500,
+   "Six / xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "rolling",
+   3,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   0,
+   "One",
+   "Two"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   1500,
+   "One",
+   "Two"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   6100,
+   "Three",
+   "Four"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   9000,
+   "Four",
+   "Five (yeah)"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   10500,
+   "Five (yeah)",
+   "Six"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   12500,
+   "Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   1,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   0,
+   "One / Two",
+   "Three"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   1500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   2500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   6100,
+   "Three / Four",
+   "Five (yeah)"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   9000,
+   "Three / Four",
+   "Five (yeah)"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   10500,
+   "Five (yeah) / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   12500,
+   "Five (yeah) / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   16500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   2,
+   99999,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   0,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   1500,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   2500,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   6100,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   9000,
+   "Four / Five (yeah) / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   10500,
+   "Four / Five (yeah) / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   12500,
+   "Four / Five (yeah) / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   16500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   false,
+   "blocks",
+   3,
+   99999,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   0,
+   "One",
+   "Two"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   1500,
+   "One",
+   "Two"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   6100,
+   "Three",
+   "Four"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   9000,
+   "Four",
+   "Five"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   10500,
+   "Five",
+   "Six"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   12500,
+   "Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   1,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   0,
+   "One / Two",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   1500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   6100,
+   "Three / Four",
+   "Five"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   9000,
+   "Four / Five",
+   "Six"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   10500,
+   "Five / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   12500,
+   "Six / xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   2,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   0,
+   "One / Two",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   1500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   6100,
+   "Three / Four / Five",
+   "Six"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   9000,
+   "Four / Five / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   10500,
+   "Five / Six / xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   12500,
+   "Six / xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "rolling",
+   3,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   0,
+   "One",
+   "Two"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   1500,
+   "One",
+   "Two"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   2500,
+   "Two",
+   "Three"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   6100,
+   "Three",
+   "Four"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   9000,
+   "Four",
+   "Five"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   10500,
+   "Five",
+   "Six"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   12500,
+   "Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   16500,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   1,
+   99999,
+   "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   0,
+   "One / Two",
+   "Three"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   1500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   2500,
+   "One / Two",
+   "Three"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   6100,
+   "Three / Four",
+   "Five"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   9000,
+   "Three / Four",
+   "Five"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   10500,
+   "Five / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   12500,
+   "Five / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   16500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   2,
+   99999,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   -1,
+   null,
+   "One"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   0,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   1500,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   2500,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   4500,
+   "♪",
+   "Three"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   6100,
+   "One / Two / Three",
+   "Four"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   9000,
+   "Four / Five / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   10500,
+   "Four / Five / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   12500,
+   "Four / Five / Six",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   14500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   16500,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ],
+  [
+   true,
+   "blocks",
+   3,
+   99999,
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   ""
+  ]
+ ],
+ "totp": [
+  [
+   ",7/*F(\"rLJ2oxaKL^f+E1xvP@N",
+   0,
+   "204513"
+  ],
+  [
+   ",7/*F(\"rLJ2oxaKL^f+E1xvP@N",
+   1765000000,
+   "661409"
+  ],
+  [
+   ",7/*F(\"rLJ2oxaKL^f+E1xvP@N",
+   1999999999,
+   "952533"
+  ],
+  [
+   "OmE{ZA.J^\":0FG\\\\Uz?[@WW",
+   0,
+   "690321"
+  ],
+  [
+   "OmE{ZA.J^\":0FG\\\\Uz?[@WW",
+   1765000000,
+   "095889"
+  ],
+  [
+   "OmE{ZA.J^\":0FG\\\\Uz?[@WW",
+   1999999999,
+   "899994"
+  ],
+  [
+   "{iOFn;4}<1PFYKPV?5{%u14]M>/V0hDH",
+   0,
+   "609816"
+  ],
+  [
+   "{iOFn;4}<1PFYKPV?5{%u14]M>/V0hDH",
+   1765000000,
+   "719073"
+  ],
+  [
+   "{iOFn;4}<1PFYKPV?5{%u14]M>/V0hDH",
+   1999999999,
+   "169534"
+  ]
+ ]
+}
