@@ -1,0 +1,3 @@
+warsaw.map is made from OpenStreetMap data (tools/map/make_map.py).
+(C) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0:
+https://www.openstreetmap.org/copyright
