@@ -1,0 +1,1 @@
+WebView2 SDK 1.0.4370.26 (nuget Microsoft.Web.WebView2) - headers and the x64 static loader, for the Discord sign-in window.
